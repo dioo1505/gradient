@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+h1 {
+  font-size: 80px;
+  font-weight: 900;
+  background: radial-gradient(circle, yellow, green, orange);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h2 {
+  font-size: 100px;
+  text-transform: uppercase;
+  font-weight: 900;
+  background: url('https://www.flagsonline.it/uploads/2016-9-2/420-272/polonia.jpg')
+    center/cover no-repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h3 {
+  font-size: 100px;
+  text-transform: uppercase;
+  font-weight: 900;
+  background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxb05LCBT1sVXgA-UlY7EAeqy6maSgUXx7fA&s')
+    center/cover no-repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+button {
+  padding: 6px 40px;
+  margin: 100px 150px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(105deg, red, blue, orange);
+}
+/* background: linear-gradient(direction, color) ; */
+/* Direction: to right, to left, to bottom, to top, to top right, to bottom left */
+
+.box {
+  width: 200px;
+  height: 250px;
+  /* background-color: crimson; */
+  background: linear-gradient(
+    to right,
+    rgba(255, 166, 0, 0.358) 0%,
+    rgba(205, 93, 2, 0.586) 50%,
+    rgb(51, 48, 28) 100%
+  );
+}
+
+/* conic gradient */
+.circle {
+  width: 150px;
+  height: 150px;
+  border: none;
+  border-radius: 50%;
+  /* background-color: aqua; */
+  margin-top: 20px;
+  background: conic-gradient(
+    from -90deg,
+    red,
+    yellow,
+    green,
+    blue,
+    gold,
+    black
+  );
+}
+
+/* radial */
+.radial {
+  width: 250px;
+  height: 250px;
+  border: 2px dashed crimson;
+  border-radius: 50%;
+  background: radial-gradient(circle, yellow, green, gold);
+}
+.repeat {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    black 10px,
+    white 10px,
+    black 20px,
+    white 20px
+  );
+}
